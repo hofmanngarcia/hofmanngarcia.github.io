@@ -130,3 +130,6 @@
 .visor-a4 .papel-datos { margin:9px 0 12px; }
 .visor-a4 .doc-total { margin-top:8px; }
 .visor-a4 #sello-doc { margin-top:8px; }
+
+/* proyectos adjudicados, en la sección Sector público */
+.publico__adjudicados { margin-top:clamp(48px,6vw,80px); max-width:52ch; }
